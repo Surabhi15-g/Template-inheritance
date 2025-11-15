@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}My Website{% endblock %}</title>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Django Website</h2>
+        <hr>
+    </header>
+
+    <!-- Content area -->
+    {% block content %}
+    {% endblock %}
+
+    <hr>
+    <footer>
+        <p>© 2025 My Website</p>
+    </footer>
+
+</body>
+</html>
